@@ -1,1 +1,0 @@
-https://github.com/thinkaboutiter/SimpleLogger/wiki
